@@ -1,0 +1,1 @@
+const shopInfo = {"city": "Краснодар", "address": "Краснодар, ул. Тихого Берега, 12", "phone": "+7 (861) 000-04-30", "email": "hello@na-kryuchke.example", "hours": "Ежедневно, 09:00–20:00", "deliveryFee": 290, "freeDeliveryFrom": 5000};
