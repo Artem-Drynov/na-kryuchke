@@ -6,7 +6,7 @@ Keep identity, checkout and messages local: no payment or mail services.
 SHOP = {
     'city': 'Воронеж',
     'address': 'Воронеж, ул. Плехановская, 11',
-    'phone': '+7 (473) 000-04-30',
+    'phone': '+7 (473) 000-12-58',
     'email': 'hello@na-kryuchke.example',
     'hours': 'Ежедневно, 09:00–20:00',
     'deliveryFee': 290,
@@ -25,7 +25,7 @@ CONTACTS = f'''<section class="section shop-contacts" id="contacts">
 <form id="contactForm" novalidate><h3>Разберёмся со снастями.</h3><label>Имя<input id="contactName" required maxlength="40" placeholder="Как к тебе обращаться?" value="Алексей"></label><label>Вопрос<textarea id="contactMessage" required minlength="10" maxlength="1000" rows="4" placeholder="Расскажи, куда собираешься">Хочу собрать комплект для небольшой речки. Ловлю с берега, приманки до 20 г. Что посоветуете?</textarea></label><p id="contactFeedback" class="field-error" role="status"></p><button class="button lime" type="submit">Оставить вопрос ↗</button><small>Твой вопрос сохранится вместе с номером обращения.</small></form></section>'''
 
 DELIVERY = f'''<section class="catalog-top"><div><span class="eyebrow">ПОКУПАТЕЛЯМ</span><h1>Доставка<br><em>и оплата.</em></h1></div><p>От выбора снасти до первого заброса.<br>Соберём, упакуем и поможем добраться до воды.</p></section>
-<section class="section order-steps"><div class="section-heading"><div><span class="eyebrow">КАК СОБРАТЬ ЗАКАЗ</span><h2>Проще,<br>чем встать в 4:30.</h2></div><a class="text-link" href="catalog.html">Перейти к снастям ↗</a></div><div class="steps-grid">
+<section class="section order-steps"><div class="section-heading"><div><span class="eyebrow">КАК СОБРАТЬ ЗАКАЗ</span><h2>От корзины<br>до первого заброса.</h2></div><a class="text-link" href="catalog.html">Перейти к снастям ↗</a></div><div class="steps-grid">
 <article><span>01</span><h3>Выбери снасть.</h3><p>В карточке — фотографии и параметры. Фильтры помогут выбрать из восьми снастей ту самую.</p></article>
 <article><span>02</span><h3>Проверь корзину.</h3><p>Количество, комплект и пойманный бонус — всё перед глазами. Скидка применяется к стоимости товаров.</p></article>
 <article><span>03</span><h3>Выбери получение.</h3><p>Забери в магазине или выбери курьера по Воронежу. Стоимость доставки увидишь до подтверждения.</p></article>
