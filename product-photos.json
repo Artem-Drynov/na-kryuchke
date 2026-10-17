@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "type": "rod",
+    "title": "Спиннинг Flamingo Scorpion 802М 2,4 м / до 28гр (двухчастное)",
+    "source": "https://carptravel.ru/catalog/udilishcha/spinningovye_udilishcha/62967/",
+    "price": 2391,
+    "photos": [
+      "assets/products/1-0-l5lvpc68.jpg",
+      "assets/products/1-1-lcsch9io.jpg",
+      "assets/products/1-2-tbqie9cy.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "type": "reel",
+    "title": "Катушка инерционная EastShark 701 (60мм)",
+    "source": "https://carptravel.ru/catalog/katushki/katushki_spinningovye/62662/",
+    "price": 80,
+    "photos": [
+      "assets/products/2-0-6qya1o1x.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "type": "lure",
+    "title": "Колеблющаяся блесна EastShark FOR Pike 50мм 15гр color:136 латунь",
+    "source": "https://carptravel.ru/catalog/primanki_dlya_spinninga/blesny/61794/",
+    "price": 110,
+    "photos": [
+      "assets/products/3-0-1xsd7gkl.jpg",
+      "assets/products/3-1-1s77rbyj.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "type": "rod",
+    "title": "Спиннинг EastShark CAMO orange 240 см / 60-150гр (двухчастное)",
+    "source": "https://carptravel.ru/catalog/udilishcha/spinningovye_udilishcha/61410/",
+    "price": 1070,
+    "photos": [
+      "assets/products/4-0-74kjl9zq.jpg",
+      "assets/products/4-1-zpg8p3hr.jpg",
+      "assets/products/4-2-nzi8lik6.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "type": "reel",
+    "title": "Катушка спиннинговая Daiwa 23 FUEGO LT (4000-CP)",
+    "source": "https://carptravel.ru/catalog/katushki/katushki_spinningovye/62693/",
+    "price": 12112,
+    "photos": [
+      "assets/products/5-0-fraacd5p.jpg",
+      "assets/products/5-1-jjrrypo4.jpg",
+      "assets/products/5-2-24wudduo.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "type": "lure",
+    "title": "Колеблющаяся блесна EastShark ASP-cast  59 мм 21гр. color:305 латунь",
+    "source": "https://carptravel.ru/catalog/primanki_dlya_spinninga/blesny/62059/",
+    "price": 135,
+    "photos": [
+      "assets/products/6-0-f6drrepk.jpg",
+      "assets/products/6-1-1d4xynr6.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "type": "rod",
+    "title": "Спиннинг EastShark CAMO Gold 2,4 м / 60-150гр (двухчастное)",
+    "source": "https://carptravel.ru/catalog/udilishcha/spinningovye_udilishcha/55781/",
+    "price": 980,
+    "photos": [
+      "assets/products/7-0-udxi5ap2.jpg",
+      "assets/products/7-1-1mgz8pe8.jpg",
+      "assets/products/7-2-qncbjpet.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "type": "lure",
+    "title": "Вращающаяся блесна EastShark Screw 3 6 гр. color:788 латунь",
+    "source": "https://carptravel.ru/catalog/primanki_dlya_spinninga/blesny/61716/",
+    "price": 110,
+    "photos": [
+      "assets/products/8-0-ua9v0nfv.jpg",
+      "assets/products/8-1-1i6ngcr9.jpg"
+    ]
+  }
+]
