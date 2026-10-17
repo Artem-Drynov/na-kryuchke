@@ -8,7 +8,7 @@ quote_url='https://ru.wikiquote.org/wiki/Особенности_национал
 records=json.loads((root/'product-photos.json').read_text(encoding='utf-8'))
 for r in records:r['id']={2:5,5:2}.get(r['id'],r['id'])
 photo={r['id']:r['photos'][0] for r in records}
-hero=re.sub(r'<div class="lure-scene".*?</div>',f'''<a class="hero-photo-board" href="product.html?id=2"><span class="eyebrow">СНАСТЬ КРУПНЫМ ПЛАНОМ</span><img src="{photo[2]}" alt="Катушка Daiwa 23 Fuego LT" fetchpriority="high"><div><span>DAIWA / FUEGO LT 4000-CP</span><b>Познакомиться поближе ↗</b></div></a>''',base.hero,flags=re.S)
+hero=base.hero
 hero=re.sub(r'<span>55°.*?</span>','',hero)
 hero=hero.replace('01 / НАЧАЛО ХОРОШЕГО ДНЯ','КАТАЛОГ / ИСТОРИИ / ХОРОШИЙ КЛЁВ').replace('ЛИСТАЙ ГЛУБЖЕ ↓','СМОТРЕТЬ КАТАЛОГ ↗')
 categories=f'''<section class="section shop-categories"><div class="section-heading"><div><span class="eyebrow">КАТАЛОГ ТОВАРОВ</span><h2>Собираемся<br><em>на воду.</em></h2></div><p>Удилище, катушка, приманка.<br>Дальше — только ты и убедительные рыбацкие истории.</p></div><div class="photo-categories"><a href="catalog.html?type=rod"><div><span>01 / УДИЛИЩА</span><h3>Первый аргумент.</h3><b>Выбрать удилище ↗</b></div><img src="{photo[1]}" alt="Спиннинг Flamingo Scorpion" loading="lazy"></a><a href="catalog.html?type=reel"><div><span>02 / КАТУШКИ</span><h3>Держим под контролем.</h3><b>Выбрать катушку ↗</b></div><img src="{photo[2]}" alt="Катушка Daiwa Fuego LT" loading="lazy"></a><a href="catalog.html?type=lure"><div><span>03 / ПРИМАНКИ</span><h3>Есть о чём поговорить.</h3><b>Выбрать приманку ↗</b></div><img src="{photo[6]}" alt="Блесна EastShark ASP-cast" loading="lazy"></a></div></section>'''
