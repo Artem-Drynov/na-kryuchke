@@ -19,11 +19,11 @@ service=SERVICE
 film='''<section class="section film-quote"><span class="eyebrow">БЕЗ СУЕТЫ. В ХОРОШЕЙ КОМПАНИИ.</span><blockquote>«За солидное мужское молчание.»</blockquote><div><p>Снасти собраны. Чай в термосе. Можно просто посидеть у воды.<br>Шутки оставим на тот случай, если опять не клюёт.</p><a class="text-link" href="about.html">О магазине и контакты ↗</a></div></section>'''
 home=hero+base.base.ticker+categories+picks+promos+service+film
 catalog=base.catalog[:base.catalog.index('<section class="lake-invite')]
-catalog=catalog.replace('Твой арсенал.<br><em>Без лишних историй.</em>','Каталог<br><em>рыболовных товаров.</em>').replace('Сначала выбираем снасть.<br>Рыбацкие байки приложатся на берегу.','Удилища, катушки и приманки для твоей рыбалки.<br>Самовывоз в Краснодаре и доставка по городу.')
+catalog=catalog.replace('Твой арсенал.<br><em>Без лишних историй.</em>','Каталог<br><em>рыболовных товаров.</em>').replace('Сначала выбираем снасть.<br>Рыбацкие байки приложатся на берегу.','Удилища, катушки и приманки для твоей рыбалки.<br>Самовывоз в Воронеже и доставка по городу.')
 catalog=catalog.replace('<section class="catalog-top">','<section class="catalog-top"><!-- product browsing, not a presentation cover -->')
 catalog=catalog.replace('<option>Дальняя дистанция</option>','<option>Дальняя дистанция</option><option>Тяжёлая оснастка</option><option>Поплавочная ловля</option>')
 product=base.product
-product=product.replace('<p>В демонстрации можно выбрать самовывоз или курьера. Деньги остаются у тебя, а снасти пока живут в макете.</p>','<p>Самовывоз — бесплатно, курьер по Краснодару — 290 ₽. От 5 000 ₽ после скидки доставка бесплатная. Подробнее на странице <a href="delivery.html">«Доставка и оплата»</a>.</p>')
+product=product.replace('<p>В демонстрации можно выбрать самовывоз или курьера. Деньги остаются у тебя, а снасти пока живут в макете.</p>','<p>Самовывоз — бесплатно, курьер по Воронежу — 290 ₽. От 5 000 ₽ после скидки доставка бесплатная. Подробнее на странице <a href="delivery.html">«Доставка и оплата»</a>.</p>')
 about=base.about[:base.about.index('<section class="section faq">')]
 about=about.replace('В 4:20 нормальные люди ещё спят. Мы уже ищем второй носок, наливаем чай в термос и стараемся не разбудить весь дом молнией от чехла. У каждого свои странности. У наших хотя бы есть красивый рассвет.','В 4:30 нормальные люди ещё спят. Мы уже ищем второй носок и стараемся не разбудить весь дом молнией от чехла. У каждого свои странности. У наших хотя бы есть красивый рассвет.')
 about=re.sub(r'<section class="section cinema-note">.*?</section>','''<section class="section cinema-note"><div class="cinema-ticket"><span>ВСТРЕЧАЕМСЯ НА БЕРЕГУ</span><strong>04:30</strong><small>РАССВЕТ НЕ БУДЕТ ЖДАТЬ</small><i>МЕСТО У ВОДЫ / ПЛАН НА ВЫХОДНЫЕ</i></div><div><span class="eyebrow">СВОЯ КОМПАНИЯ. СВОЙ БЕРЕГ.</span><h2>«Культурно<br><em>отдыхать умею!»</em></h2><p>Наш план на выходные: проверить снасти, собрать компанию и уточнить, в какую сторону наш берег. Последний пункт лучше не пропускать — истории бывают разные.</p><p>Кто-то считает поклёвки. Кто-то — минуты тишины. Мы за то, чтобы каждый вернулся со своей хорошей историей. Размер улова при пересказе, конечно, может немного измениться.</p></div></section>''',about,flags=re.S)
@@ -33,7 +33,7 @@ delivery=DELIVERY
 fishing=base.fishing.replace('Хорошая техника помогает. Хорошая история — получается в любом случае.','«Три часа ни одной поклевки!» — здесь ждать столько не придётся. А вот терпение пригодится.')
 dialogs=base.dialogs
 pages={'index.html':('Главная',home),'catalog.html':('Каталог товаров',catalog),'product.html':('Карточка товара',product),'delivery.html':('Доставка и оплата',delivery),'about.html':('О магазине и контакты',about),'fishing.html':('Поймать скидку',fishing)}
-menu=[('catalog.html','Каталог товаров'),('fishing.html','Поймать скидку ↗'),('about.html','О магазине и контакты'),('delivery.html','Доставка и оплата')]
+menu=[('index.html','Главная'),('catalog.html','Каталог товаров'),('fishing.html','Поймать скидку ↗'),('about.html','О магазине и контакты'),('delivery.html','Доставка и оплата')]
 for filename,(title,content) in pages.items():
  nav=''.join(f'<a href="{url}" {"aria-current=page" if filename==url else ""}>{label}</a>' for url,label in menu)
  primary=nav
