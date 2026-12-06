@@ -1,0 +1,11 @@
+{
+  "name": "na-kryuchke",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Рыболовный магазин и игра «Поймать скидку»",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node test-retail.cjs && node test-storefront.cjs && node test-fishing.cjs && node test-desktop.cjs"
+  }
+}

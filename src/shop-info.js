@@ -1,0 +1,1 @@
+const shopInfo = {"city": "Воронеж", "address": "Воронеж, ул. Плехановская, 11", "phone": "+7 (473) 000-12-58", "email": "hello@na-kryuchke.example", "hours": "Ежедневно, 09:00–20:00", "deliveryFee": 290, "freeDeliveryFrom": 5000};
