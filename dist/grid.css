@@ -1,0 +1,134 @@
+/* 01 / Главная: 12 × 80 px columns, 20 px gutters, 1180 px content.
+   Section backgrounds stay full width; their contents share one desktop grid. */
+:root {
+  --content-width: 1180px;
+  --grid-gap: 20px;
+  --page-gutter: max(40px, calc((100% - var(--content-width)) / 2));
+}
+
+@media (min-width: 1000px) {
+  header, main, footer { max-width: none; }
+  main { overflow-x: clip; }
+
+  body > header, body > footer,
+  main > .section, main > .hero, main > .page-intro,
+  main > .catalog-top, main > .product-breadcrumb,
+  main > .fishing-page-title, main > .service-strip,
+  .page-about main > .page-intro {
+    padding-inline: var(--page-gutter);
+  }
+
+  body > header {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  header > .logo { grid-column: span 2; font-size: 25px; }
+  header > nav {
+    grid-column: span 7;
+    justify-content: center;
+    gap: 16px;
+    font-size: 11px;
+  }
+  header > .header-actions {
+    grid-column: span 3;
+    justify-content: flex-end;
+    gap: 12px;
+    min-width: 0;
+  }
+  header .account-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 6px;
+    font-size: 11px;
+    line-height: 20px;
+    max-width: none;
+    overflow: visible;
+  }
+  header .account-button::after { content: '↗'; font-size: 14px; }
+
+  .section-heading { gap: var(--grid-gap); }
+  .section-heading > :first-child { min-width: 0; }
+  .section-heading > p { width: 380px; max-width: 33.333%; }
+
+  .hero h1 { max-width: calc((100% + 20px) * 7 / 12 - 20px); }
+  .hero h1 { margin-bottom: 56px; line-height: 1.14; }
+  .hero h1 em::after { bottom: -16px; }
+  .hero-bottom { max-width: calc((100% + 20px) * 7 / 12 - 20px); }
+  .hero-bottom { gap: 32px; align-items: center; }
+  .hero-number { right: var(--page-gutter); }
+  .lure-scene {
+    right: var(--page-gutter);
+    width: calc((100% - 2 * var(--page-gutter) - 20px) / 2);
+  }
+
+  .products { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .photo-categories, .service-strip, .values, .field-guide {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .steps-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+
+  .shop-promos, .delivery-methods, .payment-section,
+  .shop-contacts, .detail-notes, .story, .product-detail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .product-detail > *, .shop-contacts > *, .detail-notes > * { min-width: 0; }
+  .detail-buy { padding-left: 0; }
+
+  .page-about .page-intro, .cinema-note {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .page-about .page-intro > .eyebrow { grid-column: 1 / -1; }
+  .page-about .page-intro > h1 { grid-column: 1 / span 7; }
+  .page-about .page-intro > p { grid-column: 8 / span 5; }
+  .cinema-note > .cinema-ticket { grid-column: 1 / span 5; }
+  .cinema-note > div:last-child { grid-column: 7 / span 6; }
+
+  .catalog-workspace, .fishing-layout {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .catalog-sidebar, .fishing-sidebar { grid-column: span 3; min-width: 0; }
+  .catalog-results, .fishing-main { grid-column: span 9; min-width: 0; }
+  .catalog-sidebar { padding-right: 20px; }
+  .catalog-results .products { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  .catalog-tools { flex-wrap: wrap; }
+  .catalog-tools .search { max-width: none; }
+
+  .catalog-top, .fishing-page-title {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  .catalog-top > div, .fishing-page-title > div { grid-column: span 8; }
+  .catalog-top > p, .fishing-page-title > p { grid-column: span 4; max-width: none; }
+
+  main > .faq { width: auto; max-width: none; margin-inline: 0; }
+  .faq > * { max-width: 980px; margin-inline: auto; }
+  .faq > .eyebrow { display: block; }
+
+  body > footer {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--grid-gap);
+  }
+  footer > div:first-child { grid-column: span 3; }
+  footer > .footer-nav { grid-column: span 6; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gap); }
+  footer > .footer-end { grid-column: span 3; margin-left: 0; max-width: none; justify-self: end; }
+}
+
+.toast { opacity: 0; visibility: hidden; pointer-events: none; }
+.toast.show { opacity: 1; visibility: visible; }
+
+/* Match the native Figma card frames; overlays must not add grid rows. */
+@media (min-width: 1000px) {
+  .product-art { display: block; height: 245px; overflow: hidden; }
+  .catalog-results .product-art { height: 220px; }
+  .product-art > .product-photo { display: block; }
+  .product h3 { min-height: 56px; margin-block: 8px 0; }
+  .product-use { min-height: 23px; }
+}
